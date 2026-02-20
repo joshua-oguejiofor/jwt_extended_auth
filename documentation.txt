@@ -1,0 +1,9 @@
+This is an upgraded structure for JWT(json web token):
+
+* It comes with in-built "create_access_token, create_refresh_token @jwt_required etc..."
+
+* With this structure developers will not have to make wrapper functons to cover for instant verification at every endpoint
+* This structure has email-verification where at user signup there will be a token sent to the user's email for prove of ownership
+not to worry, the token as you know is registered by the server and will reject it if the token is modified, and also, the email token
+is hidden in a well formatted "HTML ancor tag".
+
